@@ -1,0 +1,6 @@
+{
+  "name": "Kawsar",
+  "description": "Smart YouTube SEO Powered by Gemini AI. Research keywords, optimize titles, descriptions, hashtags, tags, thumbnails, and country audiences in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
